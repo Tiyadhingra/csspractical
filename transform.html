@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .child{
+            /* margin-top: 100px ; margin -left: 100px; */
+            /* transform: rotate(45deg); */
+            /*transform: scale(3,4); */
+            /* transform: skew(60deg , 45 deg); */
+            height:100px;
+            width:100px;
+            background-color: yellow;
+            transform:rotate(90deg);
+            border: 2px solid green;
+        }
+        .parent{
+            height:100px;
+            width:100px;
+            background-color: grey;
+            border: 1px solid grey;
+            perspective: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child">BOX1</div>
+    </div>
+</body>
+</html>
